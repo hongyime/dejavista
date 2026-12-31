@@ -1,0 +1,12 @@
+title = "dejavista gitleaks config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Committed minified dist bundles (library code, jwt false positives) and doc placeholder examples"
+paths = [
+  '''dist/.*''',
+  '''api/ai/GOOGLE_AUTH_SETUP\.md''',
+  '''ENV_SETUP\.md''',
+]
